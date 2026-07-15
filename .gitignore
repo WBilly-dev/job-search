@@ -1,0 +1,56 @@
+# ============================
+# Rust (scrapping-logic)
+# ============================
+
+# Build output
+scrapping-logic/target/
+
+# Rust backups
+**/*.rs.bk
+
+# Cargo
+scrapping-logic/Cargo.lock
+
+# ============================
+# Node / Vue (interface)
+# ============================
+
+interface/node_modules/
+interface/dist/
+interface/.vite/
+
+# Logs
+*.log
+
+# ============================
+# OS / Editor files
+# ============================
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# JetBrains
+.idea/
+
+# ============================
+# Environment files
+# ============================
+
+.env
+.env.local
+.env.*.local
+
+# ============================
+# Misc
+# ============================
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
